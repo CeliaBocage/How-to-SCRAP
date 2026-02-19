@@ -30,6 +30,7 @@ Mettre en pratique les notions du TD1 en construisant un scraper complet qui :
 ```python
 prix_texte = "£23.45"
 prix_float = float(prix_texte[1:])  # retire le £ et convertit
+"""ERROR : C'est 2: ici car il y a un espace avant le pound"""
 ```
 
 ---
