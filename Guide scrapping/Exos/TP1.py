@@ -64,7 +64,7 @@ def loop_scrapper(url : str, page_number : int):
         print(f"Page {page_number}/50 === {book_number} livres recups\n")
 
         #temps de securite pour pas etre bloquee IP par le site : C'EST LA BASE DE LA SECURITE
-        time.sleep(0.5)
+        # time.sleep(0.5)
     return M
 
 # Fonction d'appel
@@ -132,9 +132,9 @@ def main():
         # part 1
     # scraper()
         # part 2 mais utile a part 3
-    # M = iterate()
+    M = iterate()
         # part 3
-    # export_csv(M)
+    export_csv(M)
         # part 4
     Link_List = get_link()
     exemple_exemple_de_page(Link_List[0])
